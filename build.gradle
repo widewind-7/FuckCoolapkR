@@ -6,8 +6,8 @@ buildscript {
         maven { url 'https://jitpack.io' }
     }
     dependencies {
-        classpath 'com.android.tools.build:gradle:7.4.2'
-        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:1.9.20"
+        classpath 'com.android.tools.build:gradle:8.2.2'
+                classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:1.9.22"
         classpath 'com.github.megatronking.stringfog:gradle-plugin:4.0.1'
         // Obfuscator
         classpath "com.github.CodingGay:BlackObfuscator-ASPlugin:3.7"

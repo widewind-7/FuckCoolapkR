@@ -7,7 +7,7 @@ plugins {
 
 android {
     namespace = "org.luckypray.dexkit"
-    compileSdk = 33
+    compileSdk = 34
     sourceSets {
         val main by getting
         main.apply {
@@ -15,6 +15,13 @@ android {
             java.setSrcDirs(listOf("DexKit/dexkit/src/main/java"))
             res.setSrcDirs(listOf("DexKit/dexkit/src/main/res"))
         }
+    }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_11
+        targetCompatibility = JavaVersion.VERSION_11
+    }
+    kotlinOptions {
+        jvmTarget = "11"
     }
 }
 
